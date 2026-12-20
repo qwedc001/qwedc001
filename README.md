@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#15](https://github.com/qwedc001/OBot-ACM-next/pull/15) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
-2. 🗣 Commented on [#1](https://github.com/qwedc001/orange-bot/pull/1#issuecomment-7056731410) in [qwedc001/orange-bot](https://github.com/qwedc001/orange-bot)
-3. 💪 Opened PR [#1](https://github.com/qwedc001/orange-bot/pull/1) in [qwedc001/orange-bot](https://github.com/qwedc001/orange-bot)
-4. 🗣 Commented on [#5](https://github.com/std-microblock/orange-bot/pull/5#issuecomment-6973575193) in [std-microblock/orange-bot](https://github.com/std-microblock/orange-bot)
-5. ❌ Closed PR [#5](https://github.com/std-microblock/orange-bot/pull/5) in [std-microblock/orange-bot](https://github.com/std-microblock/orange-bot)
+1. ℹ️ Assigned PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+2. ℹ️ Labeled PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. 💪 Opened PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. 🎉 Merged PR [#84](https://github.com/qwedc001/Peeper-Board-Generator/pull/84) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+5. ℹ️ Labeled PR [#84](https://github.com/qwedc001/Peeper-Board-Generator/pull/84) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
