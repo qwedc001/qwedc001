@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-2. ℹ️ Labeled PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-3. 💪 Opened PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-4. 🎉 Merged PR [#84](https://github.com/qwedc001/Peeper-Board-Generator/pull/84) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-5. ℹ️ Labeled PR [#84](https://github.com/qwedc001/Peeper-Board-Generator/pull/84) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+1. 💪 Opened PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+2. ℹ️ Assigned PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. ℹ️ Labeled PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. 💪 Opened PR [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+5. 🎉 Merged PR [#84](https://github.com/qwedc001/Peeper-Board-Generator/pull/84) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
