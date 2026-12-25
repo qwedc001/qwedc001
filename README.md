@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Floating-Ocean/Easy-Pixie/pull/2) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-2. 💪 Opened PR [#1](https://github.com/Floating-Ocean/na1co-sans/pull/1) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
-3. 🎉 Merged PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-4. 🗣 Commented on [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1#issuecomment-7948511040) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-5. 💪 Opened PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+1. 🎉 Merged PR [#1](https://github.com/Floating-Ocean/na1co-sans/pull/1) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+2. 💪 Opened PR [#2](https://github.com/Floating-Ocean/Easy-Pixie/pull/2) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+3. 💪 Opened PR [#1](https://github.com/Floating-Ocean/na1co-sans/pull/1) in [Floating-Ocean/na1co-sans](https://github.com/Floating-Ocean/na1co-sans)
+4. 🎉 Merged PR [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
+5. 🗣 Commented on [#1](https://github.com/Floating-Ocean/Easy-Pixie/pull/1#issuecomment-7948511040) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
 <!--END_SECTION:activity-->
