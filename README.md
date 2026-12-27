@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#33](https://github.com/qwedc001/Peeper-Board-Generator/issues/33#issuecomment-8117329296) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-2. 🔒 Closed issue [#33](https://github.com/qwedc001/Peeper-Board-Generator/issues/33) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-3. ℹ️ Labeled issue [#89](https://github.com/qwedc001/Peeper-Board-Generator/issues/89) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-4. ℹ️ Labeled issue [#89](https://github.com/qwedc001/Peeper-Board-Generator/issues/89) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-5. ℹ️ Labeled issue [#88](https://github.com/qwedc001/Peeper-Board-Generator/issues/88) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+1. ℹ️ Labeled issue [#48](https://github.com/qwedc001/OBot-ACM-next/issues/48) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+2. ❗ Opened issue [#48](https://github.com/qwedc001/OBot-ACM-next/issues/48) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+3. ❗ Opened issue [#47](https://github.com/qwedc001/OBot-ACM-next/issues/47) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+4. ℹ️ Labeled issue [#47](https://github.com/qwedc001/OBot-ACM-next/issues/47) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+5. ℹ️ Labeled issue [#46](https://github.com/qwedc001/OBot-ACM-next/issues/46) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
 <!--END_SECTION:activity-->
