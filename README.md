@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3](https://github.com/Floating-Ocean/Easy-Pixie/pull/3#issuecomment-8097850250) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-2. 🗣 Commented on [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85#issuecomment-8086076950) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-3. 💪 Opened PR [#3](https://github.com/Floating-Ocean/Easy-Pixie/pull/3) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-4. ❌ Closed PR [#2](https://github.com/Floating-Ocean/Easy-Pixie/pull/2) in [Floating-Ocean/Easy-Pixie](https://github.com/Floating-Ocean/Easy-Pixie)
-5. 🗣 Commented on [#85](https://github.com/qwedc001/Peeper-Board-Generator/pull/85#issuecomment-8085983975) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+1. 🗣 Commented on [#33](https://github.com/qwedc001/Peeper-Board-Generator/issues/33#issuecomment-8117329296) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+2. 🔒 Closed issue [#33](https://github.com/qwedc001/Peeper-Board-Generator/issues/33) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. ℹ️ Labeled issue [#89](https://github.com/qwedc001/Peeper-Board-Generator/issues/89) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. ℹ️ Labeled issue [#89](https://github.com/qwedc001/Peeper-Board-Generator/issues/89) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+5. ℹ️ Labeled issue [#88](https://github.com/qwedc001/Peeper-Board-Generator/issues/88) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
