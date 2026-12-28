@@ -21,9 +21,9 @@
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#48](https://github.com/qwedc001/OBot-ACM-next/issues/48) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
-2. ❗ Opened issue [#48](https://github.com/qwedc001/OBot-ACM-next/issues/48) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
-3. ❗ Opened issue [#47](https://github.com/qwedc001/OBot-ACM-next/issues/47) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
-4. ℹ️ Labeled issue [#47](https://github.com/qwedc001/OBot-ACM-next/issues/47) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
-5. ℹ️ Labeled issue [#46](https://github.com/qwedc001/OBot-ACM-next/issues/46) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+1. 💪 Opened PR [#106](https://github.com/qwedc001/OBot-ACM-next/pull/106) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+2. 💪 Opened PR [#105](https://github.com/qwedc001/OBot-ACM-next/pull/105) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+3. 💪 Opened PR [#104](https://github.com/qwedc001/OBot-ACM-next/pull/104) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+4. 💪 Opened PR [#103](https://github.com/qwedc001/OBot-ACM-next/pull/103) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
+5. 💪 Opened PR [#102](https://github.com/qwedc001/OBot-ACM-next/pull/102) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
 <!--END_SECTION:activity-->
