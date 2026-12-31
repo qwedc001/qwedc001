@@ -1,25 +1,70 @@
-<h1 align="center">Hi 👋, I'm qwedc001</h1>
-<h3 align="center">a 4th year student at Qilu University of Technology.</h3>
-<h3 align="center">Currently I'm a member of <a href="https://github.com/acmerindex">@acmerindex</a> and <a href="https://github.com/PaddlePaddle/community/tree/master/pfcc">Paddle Framework Contributor Club (PFCC)</a></h3>
+<h1 align="center">Hi, I'm Zhanyuan Guo 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=qwedc001&label=Profile%20views&color=0e75b6&style=flat" alt="qwedc001" /> </p>
+<p align="center">
+  I go by <strong>qwedc001</strong>. Since retiring from ICPC, I've spent more time building leaderboards than climbing them.
+</p>
 
-- 💡 I'm a retired ACMer / ICPC Asia-East Continental Regional Bronze medalist.
-- 🌱 I’m currently working as an intern at Xiaohongshu.
-- 📝 I sometimes write articles on [https://qwedc001.github.io](https://qwedc001.github.io)
+<p align="center">
+  🎓 Fourth-year AI student at <strong>Qilu University of Technology</strong><br>
+  💼 Intern at <strong>Xiaohongshu (REDnote)</strong><br>
+  🥉 <strong>ICPC Asia-East Continental Regional</strong> bronze medalist
+</p>
 
-## Working Environment
+<p align="center">
+  Member of <a href="https://github.com/acmerindex">@acmerindex</a> and the
+  <a href="https://github.com/PaddlePaddle/community/tree/master/pfcc">Paddle Framework Contributor Club</a><br>
+  <a href="https://qwedc001.github.io">Blog</a> &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/qwedc001">Codeforces</a>
+</p>
 
-![](https://img.shields.io/badge/Core_i9_13900HX-000?logo=intel&logoColor=fff) ![](https://img.shields.io/badge/RTX_4070_Laptop-000?logo=nvidia) [![](https://img.shields.io/badge/OS-Arch%20Linux-33aadd?style=flat-square&logo=arch-linux&logoColor=ffffff)](https://www.archlinux.org/) [![](https://img.shields.io/badge/Windows_11_x64-0078D4?logo=windows&logoColor=fff)](https://microsoft.com)
-[![](https://img.shields.io/badge/REDMI-K80-f5010c?style=flat-square&logo=xiaomi&logoColor=ffffff)](https://www.mi.com/)
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> </p>
+<h3 align="center">Tech stack</h3>
 
-<p><img align="left" src="https://readme-stats-eta-flame.vercel.app/api/top-langs?username=qwedc001&show_icons=true&locale=en&layout=compact&exclude_repo=qwedc001.github.io,readme-stats,stats-cards" alt="qwedc001" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,ts,docker,linux&amp;theme=dark" alt="C++, Python, Java, TypeScript, Docker, and Linux">
+</p>
 
-<p> <img align="center" src="https://readme-stats-eta-flame.vercel.app/api?username=qwedc001&show_icons=true&locale=en&exclude_repo=qwedc001.github.io" alt="qwedc001" /></p>
+<h3 align="center">My setup</h3>
 
-## Recent Activities
+<p align="center">
+  <img src="https://img.shields.io/badge/Core%20i9--13900HX-0068B5?style=flat&amp;logo=intel&amp;logoColor=white" alt="Intel Core i9-13900HX">
+  <img src="https://img.shields.io/badge/RTX%204070%20Laptop-4B7900?style=flat&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA GeForce RTX 4070 Laptop GPU">
+  <img src="https://custom-icon-badges.demolab.com/badge/Windows%2011%20x64-0078D4?style=flat&amp;logo=windows11&amp;logoColor=white" alt="Windows 11 x64">
+  <img src="https://img.shields.io/badge/Arch%20Linux-1679A7?style=flat&amp;logo=archlinux&amp;logoColor=white" alt="Arch Linux"><br>
+  <img src="https://img.shields.io/badge/MacBook%20Air%20M5-44546A?style=flat&amp;logo=apple&amp;logoColor=white" alt="MacBook Air M5">
+  <img src="https://img.shields.io/badge/iPhone%2012-41454C?style=flat&amp;logo=apple&amp;logoColor=white" alt="iPhone 12">
+  <img src="https://img.shields.io/badge/Xiaomi%2017-D94711?style=flat&amp;logo=xiaomi&amp;logoColor=white" alt="Xiaomi 17">
+</p>
+
+## What I build
+
+I designed the architecture for **[Peeper Board Generator](https://github.com/qwedc001/Peeper-Board-Generator)** and ported [@Floating-Ocean](https://github.com/Floating-Ocean)'s [original Java project](https://github.com/Floating-Ocean/Hydro_Peeper_Module) to Python. We adopted the faster Python version and now develop it together.
+
+I separated data collection from rendering so we can reuse the same layouts across online judges. Peeper currently turns Hydro submissions into leaderboards and profile cards. Codeforces and AtCoder are on our roadmap.
+
+[![Peeper's daily leaderboard in four themes, from left to right — Misc, 赛点晨报, 夜航, and 苔庭][peeper-themes]][peeper-themes]
+
+[peeper-themes]: https://raw.githubusercontent.com/qwedc001/Peeper-Board-Generator/738a73e5a252fd789e26db0994da61908ea87952/docs/images/themes.png
+
+Those leaderboards also appear in **[OBot](https://github.com/Floating-Ocean/OBot-ACM)**, Ocean's chatbot for competitive programming teams. [I'm porting it to NoneBot](https://github.com/qwedc001/OBot-ACM-next). In my version, teammates can already check their standings and type `/contest today` to see the day's contests.
+
+My **[Tesseract plugin for Umi-OCR](https://github.com/qwedc001/tesseractOCR_umi_plugin)** recognizes text in multiple languages and detects paragraph breaks in scanned papers.
+
+I built [Na1coSans](https://github.com/Floating-Ocean/na1co-sans) with Ocean, who guided the visual design and published the font.
+
+<details>
+<summary><strong>GitHub stats &amp; recent activity</strong></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-eta-flame.vercel.app/api?username=qwedc001&amp;show_icons=true&amp;locale=en&amp;exclude_repo=qwedc001.github.io&amp;theme=github_dark">
+    <img width="395" src="https://readme-stats-eta-flame.vercel.app/api?username=qwedc001&amp;show_icons=true&amp;locale=en&amp;exclude_repo=qwedc001.github.io" alt="Zhanyuan Guo's GitHub statistics">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-eta-flame.vercel.app/api/top-langs?username=qwedc001&amp;show_icons=true&amp;locale=en&amp;layout=compact&amp;exclude_repo=qwedc001.github.io,readme-stats,stats-cards&amp;theme=github_dark">
+    <img width="300" src="https://readme-stats-eta-flame.vercel.app/api/top-langs?username=qwedc001&amp;show_icons=true&amp;locale=en&amp;layout=compact&amp;exclude_repo=qwedc001.github.io,readme-stats,stats-cards" alt="Most used languages on GitHub">
+  </picture>
+</p>
+
 <!--START_SECTION:activity-->
 1. 💪 Opened PR [#106](https://github.com/qwedc001/OBot-ACM-next/pull/106) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
 2. 💪 Opened PR [#105](https://github.com/qwedc001/OBot-ACM-next/pull/105) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
@@ -27,3 +72,5 @@
 4. 💪 Opened PR [#103](https://github.com/qwedc001/OBot-ACM-next/pull/103) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
 5. 💪 Opened PR [#102](https://github.com/qwedc001/OBot-ACM-next/pull/102) in [qwedc001/OBot-ACM-next](https://github.com/qwedc001/OBot-ACM-next)
 <!--END_SECTION:activity-->
+
+</details>
