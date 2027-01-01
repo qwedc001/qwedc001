@@ -66,11 +66,11 @@ I built [Na1coSans](https://github.com/Floating-Ocean/na1co-sans) with Ocean, wh
 </p>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-2. ℹ️ Assigned PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-3. 🗣 Commented on [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96#issuecomment-8259827191) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-4. 💪 Opened PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
-5. 🗣 Commented on [#92](https://github.com/qwedc001/Peeper-Board-Generator/issues/92#issuecomment-8259674572) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+1. 💪 Opened PR [#97](https://github.com/qwedc001/Peeper-Board-Generator/pull/97) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+2. ℹ️ Assigned PR [#97](https://github.com/qwedc001/Peeper-Board-Generator/pull/97) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+3. 🎉 Merged PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+4. ℹ️ Labeled PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
+5. ℹ️ Assigned PR [#96](https://github.com/qwedc001/Peeper-Board-Generator/pull/96) in [qwedc001/Peeper-Board-Generator](https://github.com/qwedc001/Peeper-Board-Generator)
 <!--END_SECTION:activity-->
 
 </details>
